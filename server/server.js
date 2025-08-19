@@ -1,13 +1,12 @@
-// Importing Modules
-const express = require("express");
-const mongoose = require("mongoose");
-const cors = require("cors");
-
+import express from "express";
+import mongoose from "mongoose";
+import cors from "cors";
+import dotenv from "dotenv";
+dotenv.config();
 // Inititating Express
 const app = express();
 
 // Environment Variables
-require("dotenv").config();
 
 // Connecting to Database
 mongoose

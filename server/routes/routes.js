@@ -1,7 +1,6 @@
 // Import Libraries
-const express = require("express");
-const router = express.Router();
-
+import { Router } from "express";
+const router = Router();
 // Import Controllers
 const noteController = require("../controllers/noteController");
 const messageController = require("../controllers/messageController");
