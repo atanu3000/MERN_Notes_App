@@ -16,4 +16,4 @@ const noteSchema = new Schema(
 );
 
 const Note = mongoose.model("StickyNote", noteSchema);
-module.exports = Note;
+export default Note;

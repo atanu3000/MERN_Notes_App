@@ -1,5 +1,5 @@
 // Import Model
-const Message = require("../models/message");
+import Message from "../models/message.js";
 
 // Controllers
 

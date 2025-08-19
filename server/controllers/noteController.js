@@ -1,6 +1,5 @@
 // Importing Models
-const Note = require("../models/note");
-
+import Note from "../models/note.js";
 // Controllers
 
 // To retrieve all notes from the database
